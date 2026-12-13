@@ -18,7 +18,7 @@ function fitSlide(s){s.querySelectorAll('.card').forEach(c=>{if(!c.dataset.base)
 const notes=document.getElementById('notes');
 function go(i){
   i=Math.max(0,Math.min(S.length-1,i));
-  S[cur].classList.remove('on');cur=i;const s=S[cur];s.classList.add('on');
+  if(window.closeYtG)closeYtG();S[cur].classList.remove('on');cur=i;const s=S[cur];s.classList.add('on');
   fitSlide(s);
   document.getElementById('pg').textContent=`${cur+1} / ${S.length}`;
   document.getElementById('ttl').textContent=s.dataset.title||'';
@@ -89,5 +89,27 @@ const days=[...document.querySelectorAll('.day')];
 try{const st=JSON.parse(localStorage.getItem('winter-watch-week')||'[]');days.forEach((d,i)=>d.classList.toggle('done',!!st[i]));}catch(_){}
 days.forEach(d=>d.onclick=()=>{d.classList.toggle('done');try{localStorage.setItem('winter-watch-week',JSON.stringify(days.map(x=>x.classList.contains('done'))));}catch(_){}});
 
+
+/* youtube clips */
+const CL=[["Y69QQEiRGRU", "冬天最危險的 4 小時：起床想出門怎麼做", "心臟科 林謂文醫師｜祝你健康"], ["xOb3tr72dxc", "冬天窩在家不運動，小心「成長冬眠期」", "TVBS 新聞"], ["Ear21QYv_gA", "手錶血氧偵測是什麼？醫師解說", "心臟內科醫師｜自由電子報"], ["Y2sVe1IKOSU", "Apple Watch 心電圖 ECG 怎麼操作", "iPhone瘋先生"], ["ZMgIvttjCDI", "開啟跌倒偵測、設定緊急醫療卡", "束褲3C團"], ["PYbzRI9ZKsw", "冬天怎麼穿才保暖：3 層穿法", "祝你健康"], ["VTPR3BodBIA", "天冷運動要小心：暖身怎麼做", "民視新聞"], ["Cq5J_JL_Bs0", "坐姿起立 肌力訓練", "臺北市立大學 活躍老化運動學院"], ["6PRR24CvtHA", "坐著踮腳踏步", "早安健康"], ["cZjDaObAByk", "扶牆挺身 肌力訓練", "臺北市立大學 活躍老化運動學院"], ["0eg2g716Hho", "單腳站立平衡運動", "雙和醫院"], ["38xII3z5RrY", "運動到一半胸悶胸痛怎麼辦", "安妮怎麼了｜全民學急救"], ["hBkbEDyjXpo", "膝關節退化了，還能做什麼運動", "陳相宏醫師｜早安健康"], ["CEvxXrH8-iA", "日行萬步才健康？醫師：7 千步就夠", "八大民生新聞"], ["h5ol6XPpWVE", "拋開日行萬步迷思：刺胳針研究", "人間福報"]];const CM={};CL.forEach(([i,t,s])=>CM[i]={t,s});
+const qrOf=i=>{const e=document.querySelector('#ytq [data-q="'+i+'"]');return e?e.innerHTML:''};
+const canEmbed=/github\.io$|^localhost$|^127\./.test(location.hostname);
+const yt=document.createElement('div');yt.id='yt';yt.setAttribute('role','dialog');yt.setAttribute('aria-label','示範短片');stage.appendChild(yt);
+let yl=[];
+function playYt(id){const c=CM[id];
+  const scr=canEmbed?`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${c.t}"></iframe>`
+    :`<img src="media/yt/${id}.jpg" alt=""><a href="https://youtu.be/${id}" target="_blank" rel="noopener">▶ 在 YouTube 播放</a>`;
+  yt.innerHTML=`<div class="pl"><div class="scr">${scr}</div><div class="cap">${c.t}<small>來源：${c.s}　youtu.be/${id}</small></div></div>
+  <div class="side"><button class="x" data-x>關閉 ESC</button><div class="qrb">${qrOf(id)}手機掃描觀看</div>
+  <div class="lst">${yl.length>1?yl.map(i=>`<button data-p="${i}" class="${i===id?'cur':''}"><img src="media/yt/${i}.jpg" alt="">${CM[i].t}</button>`).join(''):''}</div></div>`;
+  yt.classList.add('on');}
+function openYt(ids,id){yl=ids;playYt(id||ids[0]);}
+window.closeYtG=()=>closeYt();function closeYt(){yt.classList.remove('on');yt.innerHTML='';}
+yt.addEventListener('click',e=>{const p=e.target.closest('[data-p]');if(p)playYt(p.dataset.p);else if(e.target.closest('[data-x]')||e.target===yt)closeYt();});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&yt.classList.contains('on')){e.stopImmediatePropagation();closeYt();}},true);
+S.forEach(s=>{if(!s.dataset.yt)return;const ids=s.dataset.yt.split(',');const b=document.createElement('button');b.className='ytbtn';b.innerHTML=`▶ 示範短片${ids.length>1?' '+ids.length+' 支':''}`;b.onclick=()=>openYt(ids);s.appendChild(b);});
+const ylib=document.getElementById('ylib');
+ylib.innerHTML=CL.map(([i,t,s])=>`<button class="yc" data-y="${i}"><img src="media/yt/${i}.jpg" alt=""><span class="tt">${t}</span><span class="sr">${s}</span><span class="q">${qrOf(i)}</span></button>`).join('');
+ylib.addEventListener('click',e=>{const b=e.target.closest('[data-y]');if(b)openYt(CL.map(c=>c[0]),b.dataset.y);});
 const h=location.hash.match(/^#p(\d+)$/);go(h?+h[1]-1:0);
 }
