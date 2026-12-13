@@ -34,7 +34,7 @@ document.fonts&&document.fonts.ready.then(()=>fitSlide(S[cur]));
 /* zoom any card / move / light */
 const zoom=document.getElementById('zoom'),zin=document.getElementById('zin'),ov=document.getElementById('ov');
 const ZSEL='.card,.mv,.lt';let zc=null;
-function openZoom(c){zc=c;zin.innerHTML='';
+function openZoom(c){zc=c;zin.innerHTML='';zin.className=c.matches('.card')?'card':'';
   if(c.matches('.mv')){const im=c.querySelector('img');zin.innerHTML=`<div style="display:flex;gap:50px;align-items:center;flex:1;min-height:0"><img src="${im.src}" style="width:52%;border-radius:12px"><div style="flex:1;display:flex;flex-direction:column;gap:20px;font-size:var(--fs);line-height:1.5">${c.querySelector('.tx').innerHTML}</div></div>`;zin.querySelectorAll('b').forEach(b=>b.style.fontSize='1.3em');}
   else if(c.matches('.lt')){zin.innerHTML=`<div style="font:700 calc(var(--fs)*1.4)/1.2 var(--serif);color:${getComputedStyle(c).getPropertyValue('--c')}">${c.querySelector('.hd').innerText.replace('\n','　')}</div><div style="font-size:var(--fs);line-height:1.6">${[...c.querySelectorAll('.bd>div')].map(d=>d.outerHTML).join('')}</div>`;}
   else [...c.children].forEach(x=>zin.appendChild(x.cloneNode(true)));
