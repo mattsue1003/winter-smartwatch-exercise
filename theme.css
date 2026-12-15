@@ -54,3 +54,10 @@ h2 em,.blue h2 em,.sun h2 em{color:transparent;background:linear-gradient(90deg,
 .slide.sec .lead{color:#21465a!important}
 .slide.sec .kick{background:none;color:#fff;-webkit-background-clip:initial;background-clip:initial;text-shadow:0 2px 0 #5aa6cf}
 .slide.sec .kick::before{border-color:#fff #1f8fe0 #1f8fe0 #fff}
+/* phone portrait: 提示橫放 */
+#rot{display:none}
+@media (orientation:portrait) and (max-width:700px){
+    #rot{display:block;position:fixed;left:0;right:0;bottom:10vh;text-align:center;color:#d8f3fb;font:700 18px/1.6 "Noto Sans TC",sans-serif;padding:0 24px}
+  #rot b{display:block;font-size:22px;color:#fff}
+}
+.moves.m5{grid-template-columns:repeat(5,1fr);gap:16px}.moves.m5 .mv img{height:240px}.moves.m5 .mv b{font-size:36px}.moves.m5 .mv span{font-size:27px;line-height:1.35}.moves.m5 .mv .n{font-size:30px}.moves.m5 .mv .tx{padding:12px 16px}

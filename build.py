@@ -25,6 +25,7 @@ s=head+r('base.css')+r('extra.css')+r('theme.css')+'</style>\n</head>\n<body>\n<
 <div id="bar"></div>
 <div id="foot"><span id="ttl"></span><span class="nav"><button id="nb" aria-label="講稿" style="width:auto;padding:0 16px">講稿</button><button id="prev" aria-label="上一頁">◀</button><span id="pg"></span><button id="next" aria-label="下一頁">▶</button><button id="ovb" aria-label="全部頁面">☰</button></span></div>
 </div></div>
+<div id="rot"><b>手機橫放，看得更清楚</b>左右滑動換頁，點卡片可放大</div>
 <script>
 '''+r('app.js')+'</script>\n</body>\n</html>\n'
 def qr(m):
