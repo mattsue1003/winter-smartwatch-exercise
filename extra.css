@@ -154,3 +154,5 @@
 .wear .pic img{width:100%;height:100%;object-fit:cover;object-position:center 55%}
 .lights[style*="repeat(4"] .lt .bd{font-size:31px}
 .lights[style*="repeat(4"] .lt .bd .w{font-size:23px}
+.myth.quiz .fq .q::before{content:"猜猜看";background:var(--cobalt)}
+.myth.quiz .fq{border-left-color:var(--cobalt)}
