@@ -368,7 +368,7 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 .myth .fq .q::before{content:"迷思";font:700 .55em/1 var(--sans);background:var(--rose);color:#fff;border-radius:999px;padding:.25em .7em;margin-right:.5em;vertical-align:.25em}
 .myth .fq.show{border-left-color:#4c8a5b;background:#fff}
 .fq .a small{display:block;color:var(--muted);font-size:22px;margin-top:6px}
-.refs{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(11,1fr);gap:2px 36px;font-size:18px;line-height:1.35;padding-left:1.6em;align-items:center}
+.refs{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(14,1fr);gap:0 32px;font-size:15px;line-height:1.22;padding-left:1.6em;align-items:center}
 .refs i{color:var(--cobalt)}
 /* youtube clips */
 .ytbtn{position:absolute;right:84px;top:52px;z-index:5;font:700 24px/1 var(--sans);padding:14px 24px;border-radius:999px;border:0;background:#c4302b;color:#fff;cursor:pointer;box-shadow:0 10px 24px -12px rgba(0,0,0,.6);display:flex;gap:10px;align-items:center}
@@ -460,13 +460,48 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 </section>
 
 <!-- 3 agenda -->
+<section class="slide" data-title="破題：台灣有多老" data-note="先問大家一個問題：台灣現在有多少人？答案是兩千三百二十萬人，內政部 115 年 11 月底的戶籍統計。其中 65 歲以上有 484 萬人，占百分之 20.88，也就是每 5 個人就有 1 位是長輩，我們已經是超高齡社會。而且人口一直在減少，一年少了十萬多人，11 月一個月出生不到八千人，死亡一萬六千多人。所以照顧好自己，不要變成需要被照顧的人，是每個家庭都要面對的事。">
+  <div class="kick">先猜猜看｜內政部 115 年 11 月底</div>
+  <h2>每 5 個台灣人，就有 <em>1 位長輩</em></h2>
+  <div class="g3">
+    <div class="card" style="--c:var(--cobalt);--fs:30px"><div class="big">2,320萬</div><div class="t">台灣總人口</div><div class="d">11 月底戶籍人口，一年少了約 <b>10.9 萬</b>人</div></div>
+    <div class="card" style="--c:var(--rose);--fs:34px"><div class="big">20.88%</div><div class="t">65 歲以上</div><div class="d">484 萬人：<b>每 5 人就有 1 位</b>，已是超高齡社會</div></div>
+    <div class="card" style="--c:#8a6a1e;--fs:34px"><div class="big">生＜死</div><div class="t">11 月一個月</div><div class="d">出生 <b>7,923</b> 人，死亡 <b>16,676</b> 人</div></div>
+  </div>
+  <p class="src">內政部戶政司 115 年 11 月戶籍人口統計（115.12.10 發布）：總人口 23,197,511 人；65 歲以上 4,842,598 人（20.88%）</p>
+</section>
+
+<section class="slide" data-title="破題：平均壽命" data-note="再猜一個：台灣人平均活幾歲？內政部今年 8 月 24 日公布 114 年的簡易生命表：平均 81.27 歲，連續三年上升，已經回到疫情前的水準。女性 84.75 歲，男性 77.93 歲，女生比男生多活將近 7 歲。為什麼？常見的原因有幾個：第一，男性抽菸、喝酒、嚼檳榔的比例比較高，癌症、肝病和心血管疾病也比較早發生；第二，男性的事故傷害、職業傷害比較多；第三，男性比較不愛看醫生、身體不舒服常常忍著；女性停經前還有荷爾蒙對心血管的保護。也就是說，男女差距有一大部分是生活習慣，是可以改的。">
+  <div class="kick">內政部 115 年 8 月 24 日公布｜114 年簡易生命表</div>
+  <h2>台灣人平均活到 <em>81.27 歲</em></h2>
+  <div class="g4">
+    <div class="card top" style="--c:var(--rose);--fs:28px"><div class="big">84.75</div><div class="t">女性</div><div class="d">比全球平均多 8.6 歲</div></div>
+    <div class="card top" style="--c:var(--cobalt);--fs:28px"><div class="big">77.93</div><div class="t">男性</div><div class="d">比全球平均多 7.0 歲</div></div>
+    <div class="card top" style="--c:#8a6a1e;--fs:28px"><div class="big">6.82</div><div class="t">男女相差（歲）</div><div class="d">女性多活將近 <b>7 年</b></div></div>
+    <div class="card top" style="--c:var(--rose);--fs:26px"><div class="t">男性為什麼短？</div><ul><li>菸、酒、檳榔較多</li><li>癌症、肝病、心血管<b>較早發生</b></li><li>事故、職業傷害多</li><li>不舒服<b>常忍著</b></li></ul></div>
+  </div>
+  <p class="src">內政部〈114 年簡易生命表〉新聞稿（115.08.24）：平均壽命 81.27 歲（女 84.75、男 77.93），連續 3 年上升，已恢復疫情前水準。男女差距原因為常見解釋（行為、事故、就醫習慣、女性荷爾蒙保護），非新聞稿內容。</p>
+</section>
+
+<section class="slide" data-title="破題：活得久，更要活得好" data-note="但我想問大家：活到 81 歲，是我們要的嗎？國健署常提醒，台灣人一生平均大約有 8 年，是在不健康、需要別人照顧的狀態，可能是失能、可能是失智，可能整天躺在床上。長壽很重要，但如果最後那幾年不能自己走路、不能自己上廁所、不認得家人，長壽就沒有那麼大的意義。我們要的是：活得久，也活得好，健康的年數越長越好，需要照顧的年數越短越好。那要怎麼做？最簡單、最有證據的，就是持續動。而冬天，正是長輩最容易「一坐就不動」的季節，所以今天要教大家，用手上的手錶，冬天也能安心動。">
+  <div class="kick">壽命不只看長短</div>
+  <h2>活得久，更要 <em>活得好</em></h2>
+  <div class="g3">
+    <div class="card top" style="--c:var(--cobalt);--fs:27px"><div class="big">81 歲</div><div class="t">平均壽命</div><div class="d">活到幾歲</div></div>
+    <div class="card top" style="--c:var(--rose);--fs:27px"><div class="big">約 8 年</div><div class="t">不健康的年數</div><div class="d">失能、失智、臥床、需要人照顧</div></div>
+    <div class="card top" style="--c:#3f7d4e;--fs:27px"><div class="big">活得好</div><div class="t">我們要的</div><div class="d">健康的年數<b>拉長</b>，需要照顧的年數<b>縮短</b></div></div>
+  </div>
+  <p class="src">「不健康存活約 8 年」為國健署衛教常用說法（平均壽命減健康平均餘命；不同年份與計算方式約 7–9 年）。</p>
+</section>
+
 <section class="slide" data-title="今天聊什麼" data-note="前半段大約 25 分鐘講三件事，後半小時回答問題。邊聽可以邊把手錶拿出來看。">
   <div class="kick">今天的節目</div>
   <h2>把手錶戴好，<em>邊聽邊看</em></h2>
   <div class="menu">
-    <div class="mi"><span class="tm">01</span><span class="nm">冬天，身體發生什麼事<small>血壓、心臟、肌肉、看燈號</small></span><span class="mn">7 分</span></div>
-    <div class="mi"><span class="tm">02</span><span class="nm">看懂手錶的 5 個數字<small>怎麼量、怎麼戴、5 個數字、保命功能</small></span><span class="mn">10 分</span></div>
-    <div class="mi"><span class="tm">03</span><span class="nm">冬季運動怎麼排<small>出門前、室內 4 招、一週菜單、警訊</small></span><span class="mn">8 分</span></div>
+    <div class="mi"><span class="tm">00</span><span class="nm">破題：活得久，更要活得好<small>人口、平均壽命、不健康年數</small></span><span class="mn">3 分</span></div>
+    <div class="mi"><span class="tm">01</span><span class="nm">冬天，身體發生什麼事<small>血壓、心臟、肌肉、感冒、久坐、燈號</small></span><span class="mn">6 分</span></div>
+    <div class="mi"><span class="tm">02</span><span class="nm">看懂手錶的 5 個數字<small>怎麼量、HRV、血氧、卡路里、久坐提醒</small></span><span class="mn">10 分</span></div>
+    <div class="mi"><span class="tm">03</span><span class="nm">冬季運動怎麼排<small>出門前、在家 4 招、家事也算、一週菜單</small></span><span class="mn">6 分</span></div>
     <div class="mi"><span class="tm">04</span><span class="nm">聽友問答<small>YouTube 留言、call-in</small></span><span class="mn">30 分</span></div>
   </div>
 </section>
@@ -535,6 +570,31 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 </section>
 
 <!-- 6 CWA lights -->
+<section class="slide" data-title="天冷容易感冒？" data-note="很多人說天冷抵抗力變差，是真的嗎？要說清楚：冷本身不會讓你感冒，還是要有病毒。但哈佛的研究發現，鼻子裡的細胞會放出很多很小的「囊泡」，像一顆顆誘餌，把病毒黏住、擋下來。當鼻腔溫度降低大約 5 度，這些囊泡就少了四成左右，擋病毒的能力也變弱。可以把鼻子想成第一道城牆，天冷時守城的士兵變少了。另外冬天室內門窗關起來、大家擠在一起，病毒也比較容易傳。所以：出門戴口罩，讓吸進去的空氣比較暖、比較濕；室內記得通風、勤洗手、睡飽、規律動。要注意：四成是實驗室裡囊泡數量的變化，不是說你感冒機率增加四成。">
+  <div class="kick">天冷容易感冒，是真的嗎？</div>
+  <h2>鼻子是<em>第一道城牆</em>，天冷守兵變少</h2>
+  <div class="g3">
+    <div class="card top" style="--c:var(--cobalt);--fs:29px"><div class="t">冷不會直接致病</div><div class="d">還是要<b>有病毒</b>；但冬天門窗緊閉、人擠在一起，<b>病毒容易傳</b></div></div>
+    <div class="card top" style="--c:var(--rose);--fs:29px"><div class="big">−4 成</div><div class="t">鼻腔防線變弱</div><div class="d">鼻腔溫度降約 5°C，擋病毒的<b>小囊泡少約四成</b></div></div>
+    <div class="card top" style="--c:#3f7d4e;--fs:29px"><div class="t">怎麼守</div><div class="d">戴口罩保暖保濕、<b>室內通風</b>、勤洗手、睡飽、規律動</div></div>
+  </div>
+  <p class="src">Huang 2023 J Allergy Clin Immunol（哈佛麻省眼耳醫院；鼻腔上皮細胞外囊泡在低溫下分泌減少、抗病毒力下降；實驗室研究，非感冒機率）</p>
+</section>
+
+<section class="slide" data-title="冬天坐更久" data-note="冬天還有一個看不見的風險：坐太久。英國將近九萬人戴加速度計一週的研究，每天累計坐超過 10.6 小時的人，心臟衰竭和心血管死亡的風險明顯比較高；而且就算每週有運動 150 分鐘，風險還是比較高。好消息是：每天少坐 30 分鐘，風險就往下降。所以重點不只是「有沒有運動」，還有「有沒有一直坐」。冬天窩在沙發看電視一整天，就是最常見的狀況。後面會教大家用手錶的久坐提醒。">
+  <div class="kick">冬天坐更久｜久坐本身就是風險</div>
+  <h2>運動了，也要<em>少坐</em></h2>
+  <div class="split">
+    <div class="pic ai"><img src="media/ai/lazy.jpg" alt="冬天窩在沙發"></div>
+    <div class="stk">
+    <div class="card" style="--c:var(--rose);--fs:28px"><div class="t">坐太久</div><div class="d">每天累計<b>超過 10.6 小時</b>，心臟衰竭、心血管死亡風險明顯升高</div></div>
+    <div class="card" style="--c:var(--cobalt);--fs:28px"><div class="t">有運動</div><div class="d">每週運動達 150 分鐘的人，<b>坐太久風險仍在</b></div></div>
+    <div class="card" style="--c:#3f7d4e;--fs:28px"><div class="t">少坐</div><div class="d">把坐著的 30 分鐘拿來動，<b>風險就下降</b></div></div>
+    </div>
+  </div>
+  <p class="src">Ajufo 2025 J Am Coll Cardiol（UK Biobank 89,530 人，平均 62 歲，加速度計測量；觀察研究）</p>
+</section>
+
 <section class="slide" data-title="低溫特報三種燈號" data-note="氣象署的低溫特報只有黃、橙、紅三色，看的是平地最低氣溫；沒有特報，我們就當作綠燈。手機天氣 App 或新聞都看得到。我的建議：綠燈照常；黃燈照樣動但延長暖身、挑中午；橙燈改室內；紅燈待在溫暖室內，做輕量活動就好。">
   <div class="kick">出門前先看：中央氣象署低溫特報</div>
   <h2>看燈號，決定<em>在哪裡動</em></h2>
@@ -585,6 +645,30 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 </section>
 
 <!-- 8b wear -->
+<section class="slide" data-title="錶背的光" data-note="先看手錶背面，會一閃一閃的光，不是雷射，是 LED 小燈。綠光用來量心跳：每跳一下，手腕的血量變多一點，反射回來的光就變一點，手錶就這樣算出脈搏，所以它量的是血液容積的變化，不是直接看到心臟。紅光加近紅外線用來量血氧：含氧和缺氧的血，對這兩種光的吸收不一樣，比一比就能推算血氧。所以只要血流少、晃動、太鬆、刺青、手太冷，光的訊號就變弱，數字就不準。">
+  <div class="kick">翻過來看錶背</div>
+  <h2>一閃一閃的是 <em>LED 小燈</em>，不是雷射</h2>
+  <div class="g3">
+    <div class="card top" style="--c:#3f7d4e;--fs:29px"><div class="t">綠光｜量心跳</div><div class="d">每跳一下手腕血量變多，<b>反射的光跟著變</b>，算出脈搏</div></div>
+    <div class="card top" style="--c:var(--rose);--fs:29px"><div class="t">紅光＋近紅外線｜量血氧</div><div class="d">含氧、缺氧的血<b>吸光不同</b>，兩種光比一比推算血氧</div></div>
+    <div class="card top" style="--c:var(--cobalt);--fs:29px"><div class="t">訊號怕什麼</div><div class="d"><b>晃動、太鬆、刺青、手冷</b>：光的訊號變弱，數字就跳</div></div>
+  </div>
+  <p class="src">光體積變化描記法（PPG）：LED 光源＋感光元件，推估的是局部血液容積的脈動，不是直接測心臟收縮；Bent 2020 npj Digit Med（光學心跳誤差來源）</p>
+</section>
+
+<section class="slide" data-title="衛教小實驗：口袋走 100 步" data-note="現場可以做一個小實驗，請聽友也在家試試。走三次、每次數 100 步：第一次雙手自然擺；第二次戴錶的手插口袋；第三次另一隻手插口袋，戴錶的手照常擺。看看手錶記到幾步。通常戴錶的手插口袋最容易少算，因為手錶靠手臂擺動數步；另一隻手插口袋影響不大。推菜籃車、推助行器也會少算；反過來，坐著摺衣服、揮手，可能多算。手機放褲子口袋就不一樣，它跟著腿動，不用靠手擺。所以推車買菜那天，步數比較少，不一定是你走得少。">
+  <div class="kick">衛教小實驗｜在家也能試</div>
+  <h2>戴錶的手插口袋，<em>步數會少算</em></h2>
+  <div class="g4">
+    <div class="card top" style="--c:#3f7d4e;--fs:23px"><div class="big">100</div><div class="t">雙手自然擺</div><div class="d">對照組，最準</div></div>
+    <div class="card top" style="--c:var(--rose);--fs:23px"><div class="big">？</div><div class="t">戴錶手插口袋</div><div class="d">手臂不擺，<b>最容易少算</b></div></div>
+    <div class="card top" style="--c:var(--cobalt);--fs:23px"><div class="big">？</div><div class="t">另一手插口袋</div><div class="d">戴錶手照擺，<b>影響小</b></div></div>
+    <div class="card top" style="--c:#8a6a1e;--fs:23px"><div class="big">手機</div><div class="t">手機放褲袋</div><div class="d">跟著腿動，<b>不靠手擺</b></div></div>
+  </div>
+  <div class="card" style="--c:var(--rose);--fs:28px;flex:none;flex-direction:row;align-items:center;gap:24px;padding:16px 28px"><div class="t" style="flex:none">也會影響</div><div class="d">推菜籃車、助行器 → <b>少算</b>；坐著摺衣服、揮手 → <b>可能多算</b></div></div>
+  <p class="src">原理：腕戴錶以三軸加速度計＋演算法辨識手臂擺動；Keppler 2025 Arch Orthop Trauma Surg（慢速步態、助行器少算）。實驗結果依品牌、型號不同。</p>
+</section>
+
 <section class="slide" data-title="手錶怎麼戴才準" data-note="怎麼戴。位置：手背朝上，摸手腕小指那一側凸出來的骨頭，這就是腕骨。手錶要戴在它往手肘那一邊，中間大約隔一根手指寬。為什麼？因為骨頭凸起來，錶戴在骨頭上，錶背會翹起來，綠光照不進皮膚、外面的光漏進去，數字就跳來跳去。蘋果官方也是說戴在腕骨上方、往手肘方向，讓感應器貼緊皮膚。鬆緊：目的就是讓錶背一直貼著皮膚。測法：甩一甩手，再把手掌翻上來，錶背沒有離開皮膚就對了。太鬆會晃、量不準；太緊皮膚會悶、會癢、會壓紅。運動時可以緊一格，運動完再放鬆。">
   <div class="kick">戴錯位置，數字就跳來跳去</div>
   <h2>錶背要<em>貼緊皮膚</em>，不能壓在骨頭上</h2>
@@ -673,6 +757,17 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 </section>
 
 <!-- 12 sleep / HRV -->
+<section class="slide" data-title="HRV 是什麼" data-note="很多手錶有一個數字叫 HRV，心率變異度。它不是心跳快慢，而是每一下心跳之間，間隔有多少變化。正常人的心跳不是像節拍器一樣死板，會有一點點快慢起伏。可以把自律神經想成開車：交感神經是油門，緊張、壓力、天冷時踩下去；副交感神經是煞車，放鬆、休息時踩。HRV 比較高，通常代表油門煞車換得很靈活，身體調適能力比較好；比較低，可能是累了、沒睡好、生病前兆、壓力大。天冷也會讓 HRV 往下掉。重點一樣：跟自己平常比，不要跟別人比，也不要被一天嚇到。我們可以把它當身體的氣象預報：在自己平常範圍就是綠燈；低於平常好幾天是黃燈，今天減量、早點睡；持續很低又不舒服是紅燈，要休息、看醫師。另外要提醒：有心房顫動等心律不整的人，HRV 可能假性偏高，數字不能看。">
+  <div class="kick">數字 4 之前｜HRV 心率變異度</div>
+  <h2>心跳間隔的變化：<em>身體的調適力</em></h2>
+  <div class="g3">
+    <div class="card top" style="--c:var(--cobalt);--fs:28px"><div class="t">是什麼</div><div class="d">不是心跳快慢，是<b>每一下間隔的變化</b>；交感是油門、副交感是煞車</div></div>
+    <div class="card top" style="--c:var(--rose);--fs:28px"><div class="t">高低怎麼看</div><div class="d">高：油門煞車<b>換得靈活</b>；低：累、沒睡好、快生病、壓力、<b>天冷</b></div></div>
+    <div class="card top" style="--c:#3f7d4e;--fs:28px"><div class="t">身體氣象預報</div><ul><li><b style="color:#3f7d4e">綠</b> 在自己平常範圍</li><li><b style="color:#c9961f">黃</b> 連幾天偏低 → 減量、早睡</li><li><b style="color:#b8362a">紅</b> 持續偏低又不舒服 → 休息、就醫</li></ul></div>
+  </div>
+  <p class="src">HRV 為自律神經調節的間接指標，需在相近時間、室溫、身體狀態下與自己長期基準比較；心房顫動等心律不整可能使 HRV 異常偏高。燈號比喻為講者衛教說法，非醫療分級。</p>
+</section>
+
 <section class="slide" data-title="數字 4：睡眠與身體電量" data-note="第四個數字：睡眠，還有很多手錶有的「身體能量、壓力、HRV 心率變異」。這些數字不要一天一天緊張，看一週趨勢。如果連續幾天睡不好、能量都很低，那週運動就不要加量。反過來，白天動一動、曬太陽，對晚上睡眠是有幫助的。">
   <div class="kick">數字 4｜睡眠、壓力、身體電量（HRV）</div>
   <h2>看<em>一週趨勢</em>，不要被一晚嚇到</h2>
@@ -688,11 +783,23 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 </section>
 
 <!-- 13 SpO2 BP -->
-<section class="slide" data-title="數字 5：血氧與血壓" data-yt="Ear21QYv_gA" data-note="第五個：血氧和血壓。手錶的血氧在手冷、動來動去時很容易不準，偶爾一次 92、93 不用嚇到，坐好、手暖了再量；但重量還是低於 90，或同時很喘、嘴唇發紫，就要就醫。手錶血壓目前歐洲高血壓學會不建議拿來當診斷用，要看血壓還是用上臂式的血壓計，早晚照 722 原則量。">
+<section class="slide" data-title="血氧數字怎麼看" data-note="血氧要怎麼看？先講手錶準不準：2026 年整理 82 篇研究的蘋果手錶分析，血氧平均很接近，但單次可能差到上下 4 個百分點；血氧越低，誤差可能越大。所以手錶是提醒，不是診斷。數字怎麼看：一般人在平地、安靜坐著，95 以上是正常；93、94，坐好、手暖了，用指夾式血氧機再量，持續偏低就找醫師；92 以下，馬上就醫。有慢性肺病的人，聽醫師給你的目標。最重要：如果很喘、胸痛、嘴唇發紫、意識不清，直接打 119，不要等手錶。">
+  <div class="kick">數字 5 之前｜血氧</div>
+  <h2>手錶是<em>提醒</em>，指夾式才<em>確認</em></h2>
+  <div class="g4">
+    <div class="card top" style="--c:#3f7d4e;--fs:28px"><div class="big">95+</div><div class="t">正常</div><div class="d">安靜坐著，正常</div></div>
+    <div class="card top" style="--c:#d0782a;--fs:28px"><div class="big">93–94</div><div class="t">再確認</div><div class="d">坐好手暖，用<b>指夾式血氧機</b>再量；持續偏低找醫師</div></div>
+    <div class="card top" style="--c:var(--rose);--fs:28px"><div class="big">≤ 92</div><div class="t">馬上就醫</div><div class="d">坐好、手暖重量，<b>還是 92 以下</b>就去醫院</div></div>
+    <div class="card top" style="--c:var(--rose);--fs:28px"><div class="big">119</div><div class="t">緊急</div><div class="d">很喘、胸痛、嘴唇發紫：<b>直接打 119</b>，不要等手錶</div></div>
+  </div>
+  <p class="src">Lambe 2026 npj Digit Med（Apple Watch 82 篇研究活系統性回顧：血氧平均偏差 −0.04%，一致性界限約 ±4%）；數值分級參考英國 NHS 居家血氧機使用說明（一般成人、平地、休息時）；慢性肺病依醫師個別目標。</p>
+</section>
+
+<section class="slide" data-title="數字 5：血氧與血壓" data-yt="Ear21QYv_gA" data-note="第五個：血氧和血壓。手錶的血氧在手冷、動來動去時很容易不準，偶爾一次 92、93 不用嚇到，坐好、手暖了再量；但重量還是 92 以下，或同時很喘、嘴唇發紫，就要就醫，前一頁講過。手錶血壓目前歐洲高血壓學會不建議拿來當診斷用，要看血壓還是用上臂式的血壓計，早晚照 722 原則量。">
   <div class="kick">數字 5｜血氧、血壓</div>
   <h2>手錶看<em>參考</em>，量血壓用<em>臂式</em></h2>
   <div class="g2">
-    <div class="card top" style="--c:var(--cobalt);--fs:30px"><div class="t">血氧</div><ul><li>手冷、手在動，數字容易偏低</li><li>偶爾一次低，<b>坐好、手暖再量</b></li><li>重量仍<b>低於 90</b>，或又喘又累 → 就醫</li><li>有慢性肺病：聽醫師給的數字</li></ul></div>
+    <div class="card top" style="--c:var(--cobalt);--fs:30px"><div class="t">血氧</div><ul><li>手冷、手在動，數字容易偏低</li><li>偶爾一次低，<b>坐好、手暖再量</b></li><li>重量仍 <b>92 以下</b>，或很喘 → 就醫</li><li>有慢性肺病：聽醫師給的數字</li></ul></div>
     <div class="card top" style="--c:var(--rose);--fs:30px"><div class="t">血壓</div><ul><li>手錶血壓：目前<b>不建議當診斷</b></li><li>用上臂式血壓計，照 <b>722</b> 量</li><li>寒流來<b>重做一輪</b>，回診帶記錄</li></ul></div>
   </div>
   <div class="links" style="grid-template-columns:1fr;margin-top:-6px">
@@ -702,6 +809,35 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 </section>
 
 <!-- 14 alerts -->
+<section class="slide" data-title="卡路里怎麼看" data-note="卡路里要分清楚兩種：手錶上的「活動熱量」，是你動起來額外多用掉的；「總熱量」還包括基礎代謝，就是躺著不動也要用的，長輩大約一千到一千六百大卡，再加上吃東西消化用掉的。所以活動熱量 200，不代表你今天只用掉 200。而且熱量是手錶估的，2026 年蘋果手錶 82 篇研究的整理，熱量的誤差常常很大，比步數、心跳都大。所以拿來當目標可以，不要拿來算可以多吃多少。給大家一個好設定的參考：平常活動少的長輩，活動熱量先抓 100 到 150；可以自己走的長輩 150 到 300；體力好的 300 到 500。這是我給的設定建議，不是正式標準，最實在的還是看步數和運動分鐘。">
+  <div class="kick">卡路里｜分清楚兩種</div>
+  <h2>手錶的<em>活動熱量</em>，不是一天<em>總熱量</em></h2>
+  <div class="split">
+    <div class="stk">
+    <div class="card" style="--c:var(--cobalt);--fs:27px"><div class="t">總熱量</div><div class="d">基礎代謝（長輩約 1,000–1,600 大卡）＋活動熱量＋消化食物</div></div>
+    <div class="card" style="--c:var(--rose);--fs:27px"><div class="t">活動熱量</div><div class="d">動起來<b>額外</b>用掉的；手錶<b>用估的</b>，誤差常常很大</div></div>
+    <div class="card" style="--c:#8a6a1e;--fs:27px"><div class="t">怎麼用</div><div class="d">當<b>目標</b>可以，不要拿來<b>算能多吃多少</b></div></div>
+    </div>
+    <div class="stk">
+    <div class="card" style="--c:#3f7d4e;--fs:30px"><div class="big">100–150</div><div class="t">活動少</div><div class="d">活動熱量目標</div></div>
+    <div class="card" style="--c:var(--cobalt);--fs:30px"><div class="big">150–300</div><div class="t">可自己走</div><div class="d">活動熱量目標</div></div>
+    <div class="card" style="--c:var(--rose);--fs:30px"><div class="big">300–500</div><div class="t">體力好</div><div class="d">活動熱量目標</div></div>
+    </div>
+  </div>
+  <p class="src">Lambe 2026 npj Digit Med（熱量消耗誤差不一致且常很大）；Fuller 2020 JMIR mHealth uHealth。右欄活動熱量目標為講者設定建議，非正式標準；各品牌「活動」與「總熱量」定義不同。</p>
+</section>
+
+<section class="slide" data-title="久坐提醒：30＋5" data-note="前面說冬天坐太久是風險，手錶剛好可以幫忙。蘋果手錶每小時到 50 分還沒站起來動一分鐘，就會提醒；Garmin 部分型號連續一小時不動會提醒，走個兩分鐘就解除；Fitbit 每小時 250 步、小米手環也有活動提醒，各型號不同，請家人幫忙打開。那多久起來一次最好？2023 年哥倫比亞大學的實驗，中老年人坐 8 小時，比較五種打斷久坐的方法，只有「每 30 分鐘起來走 5 分鐘」同時讓飯後血糖和血壓都改善；每小時走 1 分鐘，血壓也有下降。這個研究只有 11 個人、是短期的，但給我們一個好記的口訣：30 加 5，每坐 30 分鐘起來動 3 到 5 分鐘；還做不到，就先動 1、2 分鐘。倒杯水、原地踏步、看廣告時起來走走都算。">
+  <div class="kick">數字之外｜久坐提醒</div>
+  <h2>每坐 <em>30 分鐘</em>，起來動 <em>3–5 分鐘</em></h2>
+  <div class="g3">
+    <div class="card top" style="--c:var(--cobalt);--fs:27px"><div class="t">手錶會提醒</div><div class="d">Apple：每小時 50 分未起身｜Garmin：1 小時不動｜Fitbit：每小時 250 步｜小米：活動提醒</div></div>
+    <div class="card top" style="--c:var(--rose);--fs:27px"><div class="big">30＋5</div><div class="t">30＋5 的研究</div><div class="d">坐 8 小時的實驗：<b>每 30 分鐘走 5 分鐘</b>，飯後血糖、血壓都改善</div></div>
+    <div class="card top" style="--c:#3f7d4e;--fs:27px"><div class="t">在家怎麼做</div><div class="d">倒杯水、原地踏步、<b>廣告時間起來走</b>；做不到先動 1–2 分鐘</div></div>
+  </div>
+  <p class="src">Duran 2023 Med Sci Sports Exerc（哥倫比亞大學隨機交叉試驗，11 位中老年人，短期結果）；久坐提醒功能依品牌、型號、韌體而異。</p>
+</section>
+
 <section class="slide" data-title="手錶的保命功能" data-yt="Y2sVe1IKOSU,ZMgIvttjCDI" data-note="手錶最重要的不是數字，是這幾個保命功能，請家人幫忙打開。心跳過高、過低通知；不規則心律通知；跌倒偵測；緊急 SOS 和緊急聯絡人。Fitbit 心臟研究四十五萬人，約 1% 收到不規則心律通知，65 歲以上是 4%；通知當下真的是心房顫動的比例高達 98%，所以收到一定要去心臟科確認。跌倒偵測也不是萬能，整合研究發現大約抓得到八成，也會誤報，還是要先預防跌倒。">
   <div class="kick">請家人幫忙打開</div>
   <h2>手錶的 4 個<em>保命功能</em></h2>
@@ -791,6 +927,24 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 </section>
 
 <!-- 21 week plan -->
+<section class="slide" data-title="家事也算身體活動" data-note="很多長輩說：我沒時間運動，可是每天都在做家事。好消息：世界衛生組織說的「身體活動」，只要是用到肌肉、消耗能量的動作都算，家事、買菜、種花、走路都算。台灣中高齡五千人追蹤 12 年的研究：休閒運動不夠的人，有做家事的，死亡風險比較低；分男女看，女性比較明顯。那動和吃哪個重要？伊朗四萬人追蹤 14 年，分四組：多動又吃得好，風險最低；多動但吃不好第二；少動但吃得好第三；少動又吃不好最高。但要說清楚，這是觀察研究，不是說運動永遠比飲食重要，兩個都要。冬天的重點：不用等到能上健身房，先少坐、多動，家事也是運動。">
+  <div class="kick">冬天在家也能動</div>
+  <h2>家事、買菜、種花，<em>都算身體活動</em></h2>
+  <div class="split">
+    <div class="stk">
+    <div class="card" style="--c:#3f7d4e;--fs:27px"><div class="t">WHO</div><div class="d">用到肌肉、會消耗能量的動作<b>都算</b>：家事、買菜、園藝、走路</div></div>
+    <div class="card" style="--c:var(--cobalt);--fs:27px"><div class="t">台灣研究</div><div class="d">中高齡 4,960 人追蹤 12 年：運動不夠但<b>有做家事</b>，死亡風險較低（女性較明顯）</div></div>
+    </div>
+    <div class="stk g4" style="display:grid!important;grid-template-columns:1fr 1fr;grid-auto-rows:1fr">
+    <div class="card" style="--c:#3f7d4e;--fs:26px"><div class="big">−21%</div><div class="t">多動＋吃得好</div><div class="d">死亡風險最低</div></div>
+    <div class="card" style="--c:var(--cobalt);--fs:26px"><div class="big">−16%</div><div class="t">多動＋吃不好</div><div class="d">第二</div></div>
+    <div class="card" style="--c:#8a6a1e;--fs:26px"><div class="big">−9%</div><div class="t">少動＋吃得好</div><div class="d">第三</div></div>
+    <div class="card" style="--c:var(--rose);--fs:26px"><div class="big">基準</div><div class="t">少動＋吃不好</div><div class="d">比較基準</div></div>
+    </div>
+  </div>
+  <p class="src">Bull 2020 Br J Sports Med（WHO 定義）；Liu 2023 J Epidemiol（TLSA，HR 0.85）；Kazemi 2022 Int J Behav Nutr Phys Act（Golestan 世代 40,692 人，全死因 HR 0.79／0.84／0.91／1.00，依原文表 3；觀察研究）</p>
+</section>
+
 <section class="slide" data-title="一週冬季運動菜單" data-note="一週怎麼排：世界衛生組織建議，每週 150 分鐘中等強度，肌力至少兩天，65 歲以上每週三天以上要練平衡。排成這樣：一三五健走 30 分鐘，二四在家四招，再加原地踏步或跟著影片動 15 分鐘，週六和家人一起走加平衡，週日伸展休息。算起來：有氧 4 天 30 分加 2 天 15 分剛好 150 分，肌力兩天、平衡三天。注意肌力訓練不算在 150 分鐘裡面，是另外加的。做完了就點一下打勾，手錶也可以設每週目標。">
   <div class="kick">世界衛生組織建議：每週 150 分鐘＋肌力 2 天＋平衡 3 天</div>
   <h2>一週冬季<em>運動菜單</em>　<span style="font-size:.5em;color:var(--muted)">做完點一下打勾</span></h2>
@@ -927,9 +1081,13 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
     <li>Lubitz SA, et al. Detection of AF using wearable devices: Fitbit Heart Study. <i>Circulation</i> 2022.</li>
     <li>Stergiou GS, et al. Cuffless BP measuring devices: ESH statement. <i>J Hypertens</i> 2022.</li>
     <li>Sternbach TJ, et al. Indoor and outdoor temperatures and wintertime BP in Chinese adults. <i>J Hypertens</i> 2022.</li>
+    <li>Kazemi A, et al. Physical activity and diet: four lifestyles and mortality, Golestan Cohort. <i>Int J Behav Nutr Phys Act</i> 2022.</li>
     <li>Alahmad B, et al. Extreme temperatures and cardiovascular mortality, 27 countries. <i>Circulation</i> 2023.</li>
     <li>Khurshid S, et al. "Weekend warrior" physical activity and cardiovascular disease. <i>JAMA</i> 2023.</li>
     <li>Janssen H, et al. Cold indoor temperatures and health: systematic review. <i>Public Health</i> 2023.</li>
+    <li>Huang D, et al. Cold exposure impairs extracellular vesicle swarm-mediated nasal antiviral immunity. <i>J Allergy Clin Immunol</i> 2023.</li>
+    <li>Duran AT, et al. Breaking up prolonged sitting: dose-response randomized crossover trial. <i>Med Sci Sports Exerc</i> 2023.</li>
+    <li>Liu YT, et al. Domain-specific physical activity and all-cause mortality in Taiwan (TLSA). <i>J Epidemiol</i> 2023.</li>
     <li>Singh B, et al. Real-world accuracy of wearable trackers for detecting medical conditions. <i>JMIR mHealth uHealth</i> 2024.</li>
     <li>Lawford BJ, et al. Exercise for osteoarthritis of the knee. <i>Cochrane Database Syst Rev</i> 2024.</li>
     <li>Zhang Y, et al. Seasonal impacts on wearable-measured circadian rhythm and steps. <i>J Med Internet Res</i> 2024.</li>
@@ -937,8 +1095,10 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
     <li>Leota J, et al. Dose-response relationship between evening exercise and sleep. <i>Nat Commun</i> 2025.</li>
     <li>Keppler AM, et al. Wearables for mobility measurement in older and injured adults. <i>Arch Orthop Trauma Surg</i> 2025.</li>
     <li>Trezise J, et al. Step reduction then exercise training in 40–60-year-old women. <i>J Cachexia Sarcopenia Muscle</i> 2025.</li>
+    <li>Ajufo E, et al. Accelerometer-measured sedentary behavior and future cardiovascular disease. <i>J Am Coll Cardiol</i> 2025.</li>
+    <li>Lambe R, et al. The accuracy of Apple Watch measurements: living systematic review. <i>npj Digit Med</i> 2026.</li>
   </ol>
-  <p class="src">燈號：中央氣象署〈低溫特報〉。戴法：Apple、Fitbit 官方支援頁。心跳區間：ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)。</p>
+  <p class="src">人口與壽命：內政部戶政司 115 年 11 月戶籍統計、內政部 114 年簡易生命表。燈號：中央氣象署〈低溫特報〉。血氧分級：英國 NHS。入浴：日本消費者廳。戴法：Apple、Fitbit 官方支援頁。心跳區間：ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)。</p>
 </section>
 
 <!-- 28 end -->
